@@ -1,0 +1,63 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# ======================
+# Virtual Environment
+# ======================
+venv/
+env/
+ENV/
+.venv/
+
+# ======================
+# Environment Variables
+# ======================
+.env
+
+# ======================
+# Chroma DB / Vector DB
+# ======================
+chroma_db/
+*.sqlite
+*.db
+
+# ======================
+# Jupyter Notebook
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# IDEs
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# LangChain / LangGraph cache (optional)
+# ======================
+.langchain/
+.langgraph/
+
+# ======================
+# Python packaging
+# ======================
+dist/
+build/
+*.egg-info/
